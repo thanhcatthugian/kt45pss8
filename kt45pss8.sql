@@ -102,7 +102,7 @@ end as status_name
  where bo.book_id is not null
  );
  
- select c.category_name, b.price
+ select c.category_name,b.title, b.price
  from books as b inner join category as c
  on c.category_id = b.category_id
 where b.price = (
